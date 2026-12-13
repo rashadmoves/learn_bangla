@@ -14,9 +14,11 @@
 | 1:06 | ত থ দ ধ ন | To, tho, do, dho, dontto no | |
 | 1:11 | প ফ ব ভ ম | Po, pho, bo, bho, mo | |
 | 1:16 | য র ল শ ষ | Ontostho jo, ro, lo, talobbo sho, murdhonno sho | |
-| 1:24 | স হ ড় ঢ় য় | Dontto so, ho, ṛo, ṛho, ontostho yo | |
+| 1:24 | স হ ড় ঢ় য় | Dontto so, ho, doishuno ro, dhoishuno rho, onthostho | |
 | 1:31 | ৎ ং ঃ ঁ | Khonḍo to, onushshor, bishorgo, chondrobindu | |
 | 1:39 | এই আমাদের ব্যঞ্জনবর্ণ। | Ei amader bênjonborno. | These are our consonants. |
 | 1:47 | রেখো ধরে বর্ণ। | Rekho dhore borno. | Remember the letters. |
 
 At 0:33, **শোনো দিয়ে কর্ণ**. Literally, it means “listen with your ears.” **কর্ণ** is a literary word for “ear.”
+
+**At 1:24**, the video shows **স হ য় ড় ঢ়**. When singing along, follow the usual alphabet order **স হ ড় ঢ় য়**. After **হ**, look for the dotted **ড** (ড়), then the dotted **ঢ** (ঢ়), then the dotted **য** (য়). The last name sounds like *onthostho* here. Its full name is **অন্তঃস্থ য়** (*onthostho yo*).
