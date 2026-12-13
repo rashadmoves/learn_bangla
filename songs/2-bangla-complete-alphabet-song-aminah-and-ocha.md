@@ -21,4 +21,4 @@
 
 At 0:33, **শোনো দিয়ে কর্ণ**. Literally, it means “listen with your ears.” **কর্ণ** is a literary word for “ear.”
 
-**At 1:24**, the video shows **স হ য় ড় ঢ়**. When singing along, follow the usual alphabet order **স হ ড় ঢ় য়**. After **হ**, look for the dotted **ড** (ড়), then the dotted **ঢ** (ঢ়), then the dotted **য** (য়). The last name sounds like *onthostho* here. Its full name is **অন্তঃস্থ য়** (*onthostho yo*).
+At 1:24, the video shows **স হ য় ড় ঢ়**. When singing along, follow the usual alphabet order **স হ ড় ঢ় য়**. After **হ**, look for the dotted **ড** (ড়), then the dotted **ঢ** (ঢ়), then the dotted **য** (য়). The last name sounds like *onthostho* here. Its full name is **অন্তঃস্থ য়** (*onthostho yo*).
