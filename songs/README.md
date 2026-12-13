@@ -4,6 +4,6 @@
 2. **Sing along.** Play the video and sing along. Use the English transliteration to help for non Bangla readers.
 2. **Go solo.** Turn off the video and sing using only the lyrics file.
 3. **Test your memory.** Write the lyrics from scratch.
-4. **Level up**. Move on to the next song.
+4. **Level up**. Move on to the next song. [Browse All Songs](./)
 
 Have fun!
