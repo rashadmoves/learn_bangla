@@ -1,6 +1,6 @@
 # গানে গানে স্বরবর্ণ · Gane Gane Shoroborno
 
-[Video by Khelapora](https://www.youtube.com/watch?v=6aarXEJtb0c)
+[Original song from Youtube Channel: Khelapora খেলাপড়া](https://www.youtube.com/watch?v=6aarXEJtb0c)
 
 ## Verse 1
 
@@ -34,7 +34,7 @@
 | ও | O | Vowel letter ও (oh) |
 | ঔ | Ou | Vowel letter ঔ (ow) |
 
-## Verse 3 · Tentative reconstruction
+## Verse 3 
 
 | Bangla | Transliteration | English |
 | --- | --- | --- |
