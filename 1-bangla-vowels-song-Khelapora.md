@@ -47,4 +47,3 @@
 
 - **aw** is the sound of অ here, and **oh** is the sound of ও. **oi** sounds roughly like “oy” in “boy,” and **ou** like “ow” in “cow.”
 - **হ্রস্ব** means “short” and **দীর্ঘ** means “long.” These are traditional letter names. In everyday Bangla, ই and ঈ both sound like “ee,” and উ and ঊ both sound like “oo.”
-- Sing the letters in order, then cover the row and write all eleven from memory.
