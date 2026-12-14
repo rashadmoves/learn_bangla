@@ -12,7 +12,7 @@ A collection of songs and video lessons for English speakers learning Bangla.
 I add new songs and lessons as they’re ready. To get an email when I open a pull request for an update, follow these steps.
 
 1. Sign in to GitHub and open [Learn Bangla](https://github.com/rashadmoves/learn_bangla).
-2. On desktop, select **Watch**. On mobile, tap the **🔔 bell icon (Notifications)** or **Watch**, depending on your app or browser.
+2. Select **👁️ eye icon (Watch)** or **🔔 bell icon (Notifications)**, depending on your app or browser.
 3. Choose **Custom**, select **Pull requests**, and save your selection.
 4. In your [notification settings](https://github.com/settings/notifications), enable email for repositories you watch.
 
