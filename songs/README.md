@@ -1,5 +1,7 @@
 # Learn Bangla by Singing
 
+[Listen to all the songs on YouTube](https://youtube.com/playlist?list=PLP9Xc2VDCOyY&si=Ri8OTWv_103yt72U) and sing along with the lyrics here.
+
 ## How to practice
 
 1. **Get started.** Start with [Level 1](1-bangla-vowels-song-khelapora.md) to learn the Bangla vowels.
