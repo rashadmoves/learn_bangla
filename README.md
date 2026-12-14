@@ -18,7 +18,7 @@ I add new songs and lessons as they’re ready. To get an email when I open a pu
 
 ## Motivation
 
-I'm a first-generation Bengali American and the child of Bangladeshi immigrants. In my community, I've noticed that many children of immigrants struggle to speak Bangla, and even fewer can read or write it. Even those who speak Bangla fluently often switch to English when they know the other person speaks it too.
+I'm a Bengali American born and raised in the US to Bangladeshi immigrant parents. In my community, I've noticed that many children of immigrants struggle to speak Bangla, and even fewer can read or write it. Even those who speak Bangla fluently often switch to English when they know the other person speaks it too.
 
 I started this project to help families like mine pass Bangla on to the next generation.
 
