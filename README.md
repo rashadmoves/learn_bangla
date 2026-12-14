@@ -1,6 +1,6 @@
 # Learn Bangla
 
-A collection of songs and reading lessons for English speakers learning Bangla.
+A collection of songs and video lessons for English speakers learning Bangla.
 
 ## Resources
 
