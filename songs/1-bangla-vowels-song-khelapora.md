@@ -43,19 +43,19 @@
 
 ## Pronunciation and handwriting
 
-| Vowel | Vowel sign (কার) | With ক |
-| --- | --- | --- |
-| অ | No sign | ক |
-| আ | ◌া | কা |
-| ই | ◌ি | কি |
-| ঈ | ◌ী | কী |
-| উ | ◌ু | কু |
-| ঊ | ◌ূ | কূ |
-| ঋ | ◌ৃ | কৃ |
-| এ | ◌ে | কে |
-| ঐ | ◌ৈ | কৈ |
-| ও | ◌ো | কো |
-| ঔ | ◌ৌ | কৌ |
+| Vowel | Vowel sign (কার) | With ক | Transliteration |
+| --- | --- | --- | --- |
+| অ | No sign | ক | kaw |
+| আ | ◌া | কা | ka |
+| ই | ◌ি | কি | ki |
+| ঈ | ◌ী | কী | kee |
+| উ | ◌ু | কু | ku |
+| ঊ | ◌ূ | কূ | koo |
+| ঋ | ◌ৃ | কৃ | kri |
+| এ | ◌ে | কে | ke |
+| ঐ | ◌ৈ | কৈ | koi |
+| ও | ◌ো | কো | ko |
+| ঔ | ◌ৌ | কৌ | kou |
 
 - **aw** is the sound of অ here, and **oh** is the sound of ও. **oi** sounds roughly like “oy” in “boy,” and **ou** like “ow” in “cow.”
 - **হ্রস্ব** means “short” and **দীর্ঘ** means “long.” These are traditional letter names. In everyday Bangla, ই and ঈ both sound like “ee,” and উ and ঊ both sound like “oo.”
