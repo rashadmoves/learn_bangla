@@ -1,6 +1,6 @@
 # Learn Bangla
 
-A collection of songs and video lessons for English speakers learning Bangla.
+A collection of songs and lessons for English speakers learning Bangla.
 
 ## Resources
 
@@ -24,7 +24,7 @@ I started this project to help families like mine pass Bangla on to the next gen
 
 ### Inspiration
 
-These videos by Xiaomanyc show what it can mean to people to hear someone speak their community's language.
+These videos by Xiaomanyc show how meaningful it is for communities to keep their heritage languages alive.
 
 - [New Yorker Speaks “Cajun” in Rural Louisiana, Locals Amazed](https://youtu.be/FbfH3hQRJlk?si=XBS_gI0ZlojNBiPw)
 - [Cree Elders Get Emotional When I Speak Their Dying Language](https://youtu.be/CGi5W-gG-vs?si=4Z4_67LaehUT5tQ5)
