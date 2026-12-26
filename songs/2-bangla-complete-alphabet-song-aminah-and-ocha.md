@@ -14,7 +14,7 @@
 | 1:06 | ত থ দ ধ ন | To, tho, do, dho, dontto no | |
 | 1:11 | প ফ ব ভ ম | Po, pho, bo, bho, mo | |
 | 1:16 | য র ল শ ষ | Ontostho jo, ro, lo, talobbo sho, murdhonno sho | |
-| 1:24 | স হ ড় ঢ় য় | Dontto so, ho, doishuno ro, dhoishuno rho, onthostho | |
+| 1:24 | স হ ড় ঢ় য় | Dontto so, ho, doishuno ro, dhoishuno rho, onthostho yo | |
 | 1:31 | ৎ ং ঃ ঁ | Khonḍo to, onushshor, bishorgo, chondrobindu | |
 | 1:39 | এই আমাদের ব্যঞ্জনবর্ণ। | Ei amader bênjonborno. | These are our consonants. |
 | 1:47 | রেখো ধরে বর্ণ। | Rekho dhore borno. | Remember the letters. |
