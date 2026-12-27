@@ -1,10 +1,10 @@
 # Practice on your own
 
-Once you can read or speak a little Bangla, ask an AI assistant like [ChatGPT](https://chatgpt.com/) about something you enjoy.
+Sometimes you know exactly what you want to say in English but can't quite say it in Bangla. An AI assistant like [ChatGPT](https://chatgpt.com/) can help bridge that gap.
 
-Write or say what you can in Bangla, then repeat the question in English to clarify what you mean. Include this prompt with your question.
+Ask a question in Bangla as best you can, then ask it in English so the assistant can see what you meant. Include this prompt with your question.
 
-> Correct my Bangla and explain the changes in English. Highlight words or phrases I missed or used incorrectly. Answer in Bangla, then translate your answer into English. Pick a few conjunct consonants (যুক্তবর্ণ) from our exchange, show which letters form each one, and explain how to pronounce them.
+> Use my English question to show me how to ask it naturally in Bangla. Explain any changes in English and highlight words or phrases I missed or used incorrectly. Answer in Bangla, then translate your answer into English. Pick a few conjunct consonants (যুক্তবর্ণ) from our exchange, show which letters form each one, and explain how to pronounce them.
 
 Read the Bangla answer first. If available, use the read-aloud feature to listen as you read. Paste unfamiliar words into [Google Translate](https://translate.google.com/) to check their meaning and pronunciation.
 
