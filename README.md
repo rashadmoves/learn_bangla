@@ -2,10 +2,15 @@
 
 A collection of songs and lessons for English speakers learning Bangla.
 
-## Resources
+## How to get started
+
+Start with songs, lessons, or both. If you enjoy one more than the other, feel free to stick with it.
 
 - [Learn by singing](songs/README.md) — Sing along using Bangla lyrics and English transliterations.
 - [Learn to read](lessons/README.md) — Start with the Bangla alphabet and work up to reading conjunct consonants.
+- [Practice on your own](practice/README.md) — When you're ready, use Bangla to explore something you're curious about.
+
+The goal is to help you reach a point where you can continue learning Bangla independently, wherever your curiosity takes you.
 
 ## Get email updates
 
