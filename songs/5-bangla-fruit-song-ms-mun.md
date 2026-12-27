@@ -19,8 +19,6 @@
 | 2:44 | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
 | 2:52 | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
 
-The lyrics and repeats follow the video description. The Time column is blank because the automatic transcript didn’t reliably capture the Bangla lyrics.
-
 **ভালো লাগে** (*bhalo lage*) means “to like” here. In **মিশুর লাগে পেয়ারা**, the song leaves out **ভালো** because we’ve just heard it in Maya’s part of the line.
 
 **দাদু** (*dadu*) means “Grandpa.” Here, Grandpa uses **দাদু ভাই** (*dadu bhai*) as an affectionate name for his grandchild.
