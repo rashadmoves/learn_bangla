@@ -27,11 +27,17 @@ Conjunct consonants (যুক্তবর্ণ). These lessons are taught enti
 
 ## Written lessons
 
-1. [Hatpakha](https://hatpakha.com/janun/learn-bengali/english/)
-— A self-paced online course for English speakers learning Bengali.
-   1. [Bengali alphabet chart with English pronunciation](https://hatpakha.com/janun/learn-bengali/alphabet-chart/)
-   2. [Bengali alphabet flashcards](https://hatpakha.com/janun/learn-bengali/flashcards/) 
-   3. [Conjunct Letters Chart](https://hatpakha.com/janun/learn-bengali/pdf/chart-juktakkhor-letter/)
-   4. [Bengali numbers 1 to 100](https://hatpakha.com/janun/learn-bengali/numbers/)
-   5. [Everyday Bengali phrases](https://hatpakha.com/janun/learn-bengali/phrases/)
-   6. [Bengali words by topic](https://hatpakha.com/janun/learn-bengali/words/)
+### [Hatpakha](https://hatpakha.com/janun/learn-bengali/english/)
+
+A self-paced online course for English speakers learning Bangla.
+
+I recommend starting with the alphabet, conjunct consonants, and numbers. That's how I learned to read Bangla. It takes more effort upfront, but by lesson 5 you can try reading each phrase in Bangla before checking the English transliteration. You don't need to memorize every conjunct before moving on.
+
+If you're mainly interested in conversational Bangla, feel free to skip ahead to lessons 5 and 6.
+
+1. [Bengali alphabet chart with English pronunciation](https://hatpakha.com/janun/learn-bengali/alphabet-chart/)
+2. [Bengali alphabet flashcards](https://hatpakha.com/janun/learn-bengali/flashcards/)
+3. [Conjunct letters chart](https://hatpakha.com/janun/learn-bengali/pdf/chart-juktakkhor-letter/)
+4. [Bengali numbers 1 to 100](https://hatpakha.com/janun/learn-bengali/numbers/)
+5. [Everyday Bengali phrases](https://hatpakha.com/janun/learn-bengali/phrases/)
+6. [Bengali words by topic](https://hatpakha.com/janun/learn-bengali/words/)
