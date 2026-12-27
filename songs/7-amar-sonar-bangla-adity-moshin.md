@@ -21,10 +21,11 @@
 | 1:40 | সোনার বাংলা, আমি তোমায় ভালোবাসি। | Shonar Bangla, ami tomay bhalobashi. | Golden Bengal, I love you. |
 | 1:45 | কী শোভা, কী ছায়া গো, কী স্নেহ, কী মায়া গো— | Ki shobha, ki chhaya go, ki sneho, ki maya go— | What beauty, what shade, what tenderness, what love! |
 | 1:50 | কী আঁচল বিছায়েছ বটের মূলে, নদীর কূলে কূলে। | Ki anchol bichhayechho boter mule, nodir kule kule. | How you’ve spread the end of your sari beneath the banyan tree and along the riverbanks! |
-| 2:26 | মা, তোর মুখের বাণী | Ma, tor mukher bani | Mother, the words you speak |
-| 2:33 | আমার কানে লাগে | Amar kane lage | Sound to my ears |
-| 2:40 | সুধার মতো, মরি হায়, হায় রে— | Shudhar moto, mori hay, hay re— | As sweet as nectar. Oh, how it overwhelms me! |
-| 2:40 (continued) | মা, তোর বদনখানি মলিন হলে, | Ma, tor bodonkhani molin hole, | Mother, when your face clouds with sadness, |
+| 2:16 | মা, তোর মুখের বাণী | Ma, tor mukher bani | Mother, the words you speak |
+| 2:19 | আমার কানে লাগে | Amar kane lage | Sound to my ears |
+| 2:23 | সুধার মতো, মরি হায়, হায় রে— | Shudhar moto, mori hay, hay re— | As sweet as nectar. Oh, how it overwhelms me! |
+| 2:32 | মা, তোর মুখের বাণী আমার কানে লাগে সুধার মতো। | Ma, tor mukher bani amar kane lage shudhar moto. | Mother, your words sound as sweet as nectar to my ears. |
+| 2:35 | মা, তোর বদনখানি মলিন হলে, | Ma, tor bodonkhani molin hole, | Mother, when your face clouds with sadness, |
 | 2:49 | ও মা, আমি নয়নজলে, | O ma, ami noyonjole, | O Mother, in my tears… |
 | 2:57 | নয়নজলে ভাসি। | Noyonjole bhashi. | I’m awash in tears. |
 | 2:57 (continued) | সোনার বাংলা, | Shonar Bangla, | Golden Bengal, |
@@ -32,7 +33,7 @@
 
 The Bangla follows [Rabindranath Tagore’s lyrics on Wikipedia](https://en.wikipedia.org/wiki/Amar_Sonar_Bangla#Lyrics). Timestamps and repeats are best guesses from the automatic transcript. Rows marked “continued” share a cue with the preceding line.
 
-The times for the two lines at 1:45 and 1:50 are estimates because the automatic transcript missed them.
+The times for the lines at 1:45 and 1:50 are estimates. The line at 2:32 appears to repeat the words sung from 2:16 to 2:23.
 
 **তোমার** (*tomar*) and **তোর** (*tor*) both mean “your.” **তোর** is more intimate. Here the singer addresses Bengal as **মা** (*ma*), “Mother.”
 
