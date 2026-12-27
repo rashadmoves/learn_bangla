@@ -4,16 +4,26 @@ The goal of these lessons is to help you read Bangla independently so you can ex
 
 ## Video lessons
 
+### Introductory lessons
+
+Choose whichever instructor you prefer (or both!).
+
 1. [Learn Bengali on YouTube](https://www.youtube.com/@learnBengali_)
    1. [Bangla Alphabet Lessons](https://youtube.com/playlist?list=PLUXCic4fXMV0RJQ6uQN7ww0LB-Rw67eqs&si=APYeocsIGwN_sm8s)
    2. [Basic Videos](https://youtube.com/playlist?list=PLUXCic4fXMV2BhoS08MK_C6_QrOiOA3RT&si=-rj_CxBqzCAHF6g4)
    3. [Bengali Pronouns & Adjective](https://youtube.com/playlist?list=PLUXCic4fXMV2qNlvMuLPP7BMEbv6ldmnz&si=Xr9m3OgBm4aYr0gD)
    4. [Bengali Verb Tutorials](https://youtube.com/playlist?list=PLUXCic4fXMV2b5fnn5BjvUywaOj2iqwyo&si=F5M1K2YV7NKY-D0n)
    5. [Bengali Numbers Tutorial](https://youtube.com/playlist?list=PLUXCic4fXMV2CqIKYKfFCXdhpg_lKSop2&si=VjgwuaTenCcelBmT)
-2. [How to Read and Write in Bengali](https://youtube.com/playlist?list=PL29liD1VgNGrvXlQDU5f56WIC0JDV7W4u&si=K6ZT5sA2kabcnmhq) by Learn Bengali with Baneebee on YouTube
-3. Conjunct consonants (যুক্তবর্ণ). These advanced lessons are taught entirely in Bangla.
-   1. [যুক্তবর্ণ শেখার নিয়ম — How to Read Conjunct Consonants](https://youtu.be/l4vb68G1U2I?si=EPunpivlf-Pwsmf2) by Bangla Shikkha and Quran Shikkha Academy on YouTube
-   2. [বাংলা যুক্তাক্ষরের সঠিক উচ্চারণ ও ব্যবহার — জ্ঞ, ঞ্ছ, ঞ্জ, ঙ্গ](https://youtu.be/CbejFbr4Y8c?si=tMq9Omp7xYR2VJZ8) by RAINDROP PRATIMA MISS on YouTube
+2. [Learn Bengali on YouTube with Baneebee](https://www.youtube.com/@baneebee)
+   1. [How to Read and Write in Bengali](https://youtube.com/playlist?list=PL29liD1VgNGrvXlQDU5f56WIC0JDV7W4u&si=K6ZT5sA2kabcnmhq)
+   2. [Speak Bengali](https://youtube.com/playlist?list=PL29liD1VgNGo_d7v6PfUUNDavmZ_5Vjrd&si=Ogjmb8v96oGNR3Qn)
+
+### Advanced lessons
+
+Conjunct consonants (যুক্তবর্ণ). These lessons are taught entirely in Bangla.
+
+1. [যুক্তবর্ণ শেখার নিয়ম — How to Read Conjunct Consonants](https://youtu.be/l4vb68G1U2I?si=EPunpivlf-Pwsmf2) by Bangla Shikkha and Quran Shikkha Academy on YouTube
+2. [বাংলা যুক্তাক্ষরের সঠিক উচ্চারণ ও ব্যবহার — জ্ঞ, ঞ্ছ, ঞ্জ, ঙ্গ](https://youtu.be/CbejFbr4Y8c?si=tMq9Omp7xYR2VJZ8) by RAINDROP PRATIMA MISS on YouTube
 
 ## Written lessons
 
