@@ -18,7 +18,7 @@ Choose whichever instructor you prefer (or both!).
 4. [Bengali Verb Tutorials](https://youtube.com/playlist?list=PLUXCic4fXMV2b5fnn5BjvUywaOj2iqwyo&si=F5M1K2YV7NKY-D0n)
 5. [Bengali Numbers Tutorial](https://youtube.com/playlist?list=PLUXCic4fXMV2CqIKYKfFCXdhpg_lKSop2&si=VjgwuaTenCcelBmT)
 
-#### [Learn Bengali on YouTube with Baneebee](https://www.youtube.com/@baneebee)
+#### [Learn Bengali with Baneebee on YouTube](https://www.youtube.com/@baneebee)
 
 1. [How to Read and Write in Bengali](https://youtube.com/playlist?list=PL29liD1VgNGrvXlQDU5f56WIC0JDV7W4u&si=K6ZT5sA2kabcnmhq)
 2. [Speak Bengali](https://youtube.com/playlist?list=PL29liD1VgNGo_d7v6PfUUNDavmZ_5Vjrd&si=Ogjmb8v96oGNR3Qn)
@@ -36,7 +36,7 @@ These lessons cover conjunct consonants (যুক্তবর্ণ) and are ta
 
 A self-paced online course for English speakers learning Bangla.
 
-I recommend starting with the alphabet, conjunct consonants, and numbers. That's how I learned to read Bangla. It takes more effort upfront, but by lesson 5 you can try reading each phrase in Bangla before checking the English transliteration. You don't need to memorize every conjunct before moving on.
+I recommend starting with the alphabet, conjunct consonants, and numbers. It takes more effort upfront, but by lesson 5 you can try reading each phrase in Bangla before checking the English transliteration. You don't need to memorize every conjunct before moving on.
 
 If you're mainly interested in conversational Bangla, feel free to skip ahead to lessons 5 and 6.
 
