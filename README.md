@@ -10,8 +10,6 @@ Start with songs, lessons, or both. If you enjoy one more than the other, feel f
 - [Learn to read](lessons/README.md) — Start with the Bangla alphabet and work up to reading conjunct consonants.
 - [Practice on your own](practice/README.md) — Once you know a little Bangla, start bridging the gap between your Bangla and English!
 
-The goal is to help you understand others and express yourself in Bangla as naturally as you do in English.
-
 ## Get email updates
 
 I add new songs and lessons as they’re ready. To get an email when I open a pull request for an update, follow these steps.
