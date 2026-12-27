@@ -25,7 +25,7 @@ Choose whichever instructor you prefer (or both!).
 
 ### Advanced lessons
 
-Conjunct consonants (যুক্তবর্ণ). These lessons are taught entirely in Bangla.
+These lessons cover conjunct consonants (যুক্তবর্ণ) and are taught entirely in Bangla.
 
 1. [যুক্তবর্ণ শেখার নিয়ম — How to Read Conjunct Consonants](https://youtu.be/l4vb68G1U2I?si=EPunpivlf-Pwsmf2) by Bangla Shikkha and Quran Shikkha Academy on YouTube
 2. [বাংলা যুক্তাক্ষরের সঠিক উচ্চারণ ও ব্যবহার — জ্ঞ, ঞ্ছ, ঞ্জ, ঙ্গ](https://youtu.be/CbejFbr4Y8c?si=tMq9Omp7xYR2VJZ8) by RAINDROP PRATIMA MISS on YouTube
