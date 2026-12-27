@@ -10,15 +10,6 @@ Start with songs, lessons, or both. If you enjoy one more than the other, feel f
 - [Learn to read](lessons/README.md) — Start with the Bangla alphabet and work up to reading conjunct consonants.
 - [Practice on your own](practice/README.md) — Once you know a little Bangla, start bridging the gap between your Bangla and English!
 
-## Get email updates
-
-I add new songs and lessons as they’re ready. To get an email when I open a pull request for an update, follow these steps.
-
-1. Sign in to GitHub and open [Learn Bangla](https://github.com/rashadmoves/learn_bangla).
-2. Select **👁️ eye icon (Watch)** or **🔔 bell icon (Notifications)**, depending on your app or browser.
-3. Choose **Custom**, select **Pull requests**, and save your selection.
-4. In your [notification settings](https://github.com/settings/notifications), enable email for repositories you watch.
-
 ## Motivation
 
 I'm a Bengali American born and raised in the US to Bangladeshi immigrant parents. In my community, I've noticed that many children of immigrants struggle to speak Bangla, and even fewer can read or write it. Even those who speak Bangla fluently often switch to English when they know the other person speaks it too.
@@ -31,3 +22,13 @@ These videos by Xiaomanyc show how meaningful it is for communities to keep thei
 
 - [New Yorker Speaks “Cajun” in Rural Louisiana, Locals Amazed](https://youtu.be/FbfH3hQRJlk?si=XBS_gI0ZlojNBiPw)
 - [Cree Elders Get Emotional When I Speak Their Dying Language](https://youtu.be/CGi5W-gG-vs?si=4Z4_67LaehUT5tQ5)
+
+
+## Get email updates
+
+I add new songs and lessons as they’re ready. To get email updates, follow these steps.
+
+1. Sign in to GitHub and open [Learn Bangla](https://github.com/rashadmoves/learn_bangla).
+2. Select **👁️ eye icon (Watch)** or **🔔 bell icon (Notifications)**, depending on your app or browser.
+3. Choose **Custom**, select **Pull requests**, and save your selection.
+4. In your [notification settings](https://github.com/settings/notifications), enable email for repositories you watch.
