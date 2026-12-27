@@ -3,21 +3,21 @@
 
 | Time | Bangla | Transliteration | English |
 | --- | --- | --- | --- |
-|  | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
-|  | মা বলে, প্রিয় আম, বাবার কাঁঠাল প্রিয়। | Ma bole, priyo am, babar kanthal priyo. | Mom says her favorite is mango. Dad’s favorite is jackfruit. |
-|  | খেতে নাকি খুব মজা, আমাকে একটু দিয়ো। | Khete naki khub moja, amake ektu diyo. | I hear they’re delicious. Give me a little too! |
-|  | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
-|  | মায়ার কলা ভালো লাগে, মিশুর লাগে পেয়ারা। | Mayar kola bhalo lage, Mishur lage peyara. | Maya likes bananas, and Mishu likes guavas. |
-|  | মেধা যখন লিচু খায়, কি খুশি! খুশি! চেহারা! | Medha jokhon lichu khay, ki khushi! Khushi! Chehara! | When Medha eats lychees, look at that happy, happy face! |
-|  | মায়ার কলা ভালো লাগে, মিশুর লাগে পেয়ারা। | Mayar kola bhalo lage, Mishur lage peyara. | Maya likes bananas, and Mishu likes guavas. |
-|  | মেধা যখন লিচু খায়, কি খুশি! খুশি! চেহারা! | Medha jokhon lichu khay, ki khushi! Khushi! Chehara! | When Medha eats lychees, look at that happy, happy face! |
-|  | দাদুর সবই লাগে ভালো— আপেল, তরমুজ, আনারস, আঙুর। | Dadur shob-i lage bhalo—apel, tormuj, anarosh, angur. | Grandpa likes them all—apples, watermelon, pineapple, and grapes. |
-|  | আমাকে ডেকে বলেন, “দাদু ভাই, ফল কিন্তু খাবে ভরপুর।” | Amake deke bolen, “Dadu bhai, fol kintu khabe bhorpur.” | He calls me over and says, “Sweetheart, make sure you eat plenty of fruit!” |
-|  | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
-|  | কামরাঙা, কমলা, আমলকি, লেবু টক হয়। | Kamranga, komola, amoloki, lebu tok hoy. | Star fruit, oranges, Indian gooseberries, and lemons taste sour. |
-|  | খেলে বাড়বে ভিটামিন সি, রোগ-বালাইতে নাই ভয়। | Khele barbe vitamin C, rog-balai-te nai bhoy. | Eat them for more vitamin C, and you won’t be afraid of getting sick! |
-|  | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
-|  | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
+| 0:06 | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
+| 0:30 | মা বলে, প্রিয় আম, বাবার কাঁঠাল প্রিয়। | Ma bole, priyo am, babar kanthal priyo. | Mom says her favorite is mango. Dad’s favorite is jackfruit. |
+| 0:36 | খেতে নাকি খুব মজা, আমাকে একটু দিয়ো। | Khete naki khub moja, amake ektu diyo. | I hear they’re delicious. Give me a little too! |
+| 0:55 | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
+| 1:02 | মায়ার কলা ভালো লাগে, মিশুর লাগে পেয়ারা। | Mayar kola bhalo lage, Mishur lage peyara. | Maya likes bananas, and Mishu likes guavas. |
+| 1:10 | মেধা যখন লিচু খায়, কি খুশি! খুশি! চেহারা! | Medha jokhon lichu khay, ki khushi! Khushi! Chehara! | When Medha eats lychees, look at that happy, happy face! |
+| 1:16 | মায়ার কলা ভালো লাগে, মিশুর লাগে পেয়ারা। | Mayar kola bhalo lage, Mishur lage peyara. | Maya likes bananas, and Mishu likes guavas. |
+| 1:24 | মেধা যখন লিচু খায়, কি খুশি! খুশি! চেহারা! | Medha jokhon lichu khay, ki khushi! Khushi! Chehara! | When Medha eats lychees, look at that happy, happy face! |
+| 1:46 | দাদুর সবই লাগে ভালো— আপেল, তরমুজ, আনারস, আঙুর। | Dadur shob-i lage bhalo—apel, tormuj, anarosh, angur. | Grandpa likes them all—apples, watermelon, pineapple, and grapes. |
+| 1:55 | আমাকে ডেকে বলেন, “দাদু ভাই, ফল কিন্তু খাবে ভরপুর।” | Amake deke bolen, “Dadu bhai, fol kintu khabe bhorpur.” | He calls me over and says, “Sweetheart, make sure you eat plenty of fruit!” |
+| 2:02 | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
+| 2:18 | কামরাঙা, কমলা, আমলকি, লেবু টক হয়। | Kamranga, komola, amoloki, lebu tok hoy. | Star fruit, oranges, Indian gooseberries, and lemons taste sour. |
+| 2:32 | খেলে বাড়বে ভিটামিন সি, রোগ-বালাইতে নাই ভয়। | Khele barbe vitamin C, rog-balai-te nai bhoy. | Eat them for more vitamin C, and you won’t be afraid of getting sick! |
+| 2:44 | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
+| 2:52 | কত রকম ফল আমরা খাই, ফল খেয়ে খুবই মজা পাই। | Koto rokom fol amra khai, fol kheye khubi moja pai. | We eat so many kinds of fruit, and we love every bite! |
 
 The lyrics and repeats follow the video description. The Time column is blank because the automatic transcript didn’t reliably capture the Bangla lyrics.
 
