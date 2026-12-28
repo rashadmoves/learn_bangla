@@ -56,9 +56,5 @@
 | 5:31 | আমার মনের মানুষ যে রে। | Amar moner manush je re. | the one my heart loves? |
 | 5:31 (continued) | আমি কোথায় পাবো তারে, | Ami kothay pabo tare, | Where can I find them, |
 | 5:41 | আমার মনের মানুষ যে রে। | Amar moner manush je re. | the one my heart loves? |
-| 5:41 (continued) | আমি… | Ami… | I… |
-
 
 [Lyrics reference on Wikipedia](https://en.wikipedia.org/wiki/Ami_Kothay_Pabo_Tare)
-
-Times mark approximate caption starts. “Continued” means the next phrase begins within the same caption. Repeats follow the performance transcript.
