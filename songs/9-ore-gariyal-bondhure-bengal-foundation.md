@@ -7,20 +7,21 @@
 | Time | Bangla | Transliteration | English |
 | --- | --- | --- | --- |
 | 0:20 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
+| 0:24 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
 | 0:30 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 0:37 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 0:37 (continued) | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 0:46 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
-| 1:10 | বন্ধু গাড়ির চাকায় ভরিয়া গান, (?) | Bondhu garir chakay bhoriya gan, | My love, filling the wheels of your cart with song, |
+| 1:10 | বন্ধু গাড়ির চাকায় ভরিয়া গান, | Bondhu garir chakay bhoriya gan, | My love, filling the wheels of your cart with song, |
 | 1:17 | অদিয়া অদিয়া চলিয়া যান রে। (?) | Odiya odiya choliya jan re. | you ride on and on. |
-| 1:26 | বন্ধু গাড়ির চাকায় ভরিয়া গান, (?) | Bondhu garir chakay bhoriya gan, | My love, filling the wheels of your cart with song, |
+| 1:26 | বন্ধু গাড়ির চাকায় ভরিয়া গান, | Bondhu garir chakay bhoriya gan, | My love, filling the wheels of your cart with song, |
 | 1:32 | অদিয়া অদিয়া চলিয়া যান রে। (?) | Odiya odiya choliya jan re. | you ride on and on. |
 | 1:41 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 1:41 (continued) | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
-| 1:52 | ওরে প্রাণের বন্ধুরে! (?) | Ore praner bondhure! | O love of my heart! |
-| 2:14 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান (?) | Bondhu, tomar mukhe Bhawaiya gan | My love, the Bhawaiya song you sing |
-| 2:22 | পাগল করে আমার প্রাণ রে। (?) | Pagol kore amar pran re. | drives my heart wild. |
-| 2:31 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান পাগল করে আমার প্রাণ রে। (?) | Bondhu, tomar mukhe Bhawaiya gan pagol kore amar pran re. | My love, the Bhawaiya song you sing drives my heart wild. |
+| 1:52 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
+| 2:14 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান | Bondhu, tomar mukhe Bhawaiya gan | My love, the Bhawaiya song you sing |
+| 2:22 | পাগল করে আমার প্রাণ রে। | Pagol kore amar pran re. | drives my heart wild. |
+| 2:31 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান পাগল করে আমার প্রাণ রে। | Bondhu, tomar mukhe Bhawaiya gan pagol kore amar pran re. | My love, the Bhawaiya song you sing drives my heart wild. |
 | 2:40 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 2:48 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 2:56 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
@@ -30,8 +31,8 @@
 | 3:42 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 3:51 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 3:59 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
-| 4:09 | হায় হায়! (?) | Hay hay! | Alas, alas! |
-| 4:12 | বন্ধু, পথে গাছের নতুন বাসা, (?) | Bondhu, pothe gachher notun basha, | My love, there’s a new nest in a tree by the road. |
+| 4:20 | বন্ধু, পথে গাছের নতুন বাসা, (?) | Bondhu, pothe gachher notun basha, | My love, there’s a new nest in a tree by the road. |
+porther not pothe?
 | 4:26 | তোমার মনত কিসের আশা রে? (?) | Tomar monot kisher asha re? | What do you hope for in your heart? |
 | 4:34 | বন্ধু, পথে গাছের নতুন বাসা, (?) | Bondhu, pothe gachher notun basha, | My love, there’s a new nest in a tree by the road. |
 | 4:42 | তোমার মনত কিসের আশা রে? (?) | Tomar monot kisher asha re? | What do you hope for in your heart? |
