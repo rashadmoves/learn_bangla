@@ -4,6 +4,8 @@
 
 | Time | Bangla | Transliteration | English |
 | --- | --- | --- | --- |
+Instrumental
+| 0:00 |||
 Mohit Khan
 | 0:26 | তুমি সুন্দর তাই চেয়ে থাকি প্রিয়
 | 0:34 | সেকি মোর অপরাধ?
