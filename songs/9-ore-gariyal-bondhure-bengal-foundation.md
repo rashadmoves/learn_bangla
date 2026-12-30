@@ -11,39 +11,40 @@
 | 0:37 (continued) | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 0:46 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
 | 1:10 | বন্ধু গাড়ির চাকায় ভরিয়া গান, | Bondhu garir chakay bhoriya gan, | My love, filling the wheels of your cart with song, |
-| 1:17 | অদিয়া অদিয়া চলিয়া যান রে। (?) | Odiya odiya choliya jan re. | you ride on and on. |
-Odiya (yojiya) choliya jan (ay) re (there's a syllabble between jan and re). Odiyai is not twice its someting else in there.
+| 1:17 | অদিয়া যোজিয়া চলিয়া যান এ রে। (?) | Odiya yojiya choliya jan e re. | you ride away. |
+Transliteration sounds right (yojiya). But in bangla you put jojiya?
 | 1:26 | বন্ধু গাড়ির চাকায় ভরিয়া গান, | Bondhu garir chakay bhoriya gan, | My love, filling the wheels of your cart with song, |
-| 1:32 | অদিয়া অদিয়া চলিয়া যান রে। (?) | Odiya odiya choliya jan re. | you ride on and on. |
-same as 1:17
+| 1:32 | অদিয়া যোজিয়া চলিয়া যান এ রে। (?) | Odiya yojiya choliya jan e re. | you ride away. |
+same q as 1:17
 | 1:41 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 1:41 (continued) | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 1:52 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
-| 2:14 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান | Bondhu, tomar mukhe Bhawaiya gan | My love, the Bhawaiya song you sing |
-i'ts thumar not thume. like in 2:31.
-| 2:22 | পাগল করে আমার প্রাণ রে। | Pagol kore amar pran re. | drives my heart wild. |
-| 2:31 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান পাগল করে আমার প্রাণ রে। | Bondhu, tomar mukhe Bhawaiya gan pagol kore amar pran re. | My love, the Bhawaiya song you sing drives my heart wild. |
+| 2:14 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান | Bondhu, thumar mukhe Bhawaiya gan | My love, the Bhawaiya song you sing |
+| 2:22 | পাগল করে আমার প্রাণ এ ররে। | Pagol kore amar pran e re. | drives my heart wild. |
+| 2:31 | বন্ধু, তোমার মুখে ভাওয়াইয়া গান পাগল করে আমার প্রাণ এ ররে। | Bondhu, thumar mukhe Bhawaiya gan pagol kore amar pran e re. | My love, the Bhawaiya song you sing drives my heart wild. |
 | 2:40 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 2:48 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 2:56 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
-| 3:17 | মরি, তোমার বন্ধু পাতাইয়া, (?) | Mori, tomar bondhu pataiya, | Alas, when I made you my love, |
-would potarhiya make more sense eg another word?
-| 3:24 | বুঝে কি না বুঝে, হায় রে! (?) | Bujhe ki na bujhe, hay re! | did I know what I was doing? Alas! |
-buje ki na, buje, the ha ri (there's a missing syllable)
-| 3:32 | ওরে, তোমার বন্ধু পাতাইয়া, বুঝে কি না বুঝে, হায় রে! (?) | Ore, tomar bondhu pataiya, bujhe ki na bujhe, hay re! | Oh, when I made you my love, did I know what I was doing? Alas! |
-same as earlier. pothaiya may not be correct. and the ha re.
+| 3:17 | মরি, তোমার, বন্ধু, পাথর হিয়া | Mori, tomar, bondhu, pathor hiya | Alas, my love, does your heart of stone |
+| 3:24 | বুঝে কি না, বুঝিতে নারি। (?) | Bujhe ki na, bujhite nari. | understand or not? I can’t tell. |
+not nari. But ha re. (bujithe ha re) I think the translation is the same tho?
+| 3:32 | ওরে, তোমার, বন্ধু, পাথর হিয়া বুঝে কি না, বুঝিতে নারি। (?) | Ore, tomar, bondhu, pathor hiya bujhe ki na, bujhite nari. | Oh, my love, I can’t tell whether your heart of stone understands. |
+ha re also here.
 | 3:42 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 3:51 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 3:59 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
-| 4:20 | বন্ধু, পথে গাছের নতুন বাসা, (?) | Bondhu, pothe gachher notun basha, | My love, there’s a new nest in a tree by the road. |
-porther not pothe?
-| 4:26 | তোমার মনত কিসের আশা রে? (?) | Tomar monot kisher asha re? | What do you hope for in your heart? |
-monot sounds off. mon is there for sure. sounds like mon dhude. like milk?
-| 4:34 | বন্ধু, পথে গাছের নতুন বাসা, (?) | Bondhu, pothe gachher notun basha, | My love, there’s a new nest in a tree by the road. |
-same question on pothe
-| 4:42 | তোমার মনত কিসের আশা রে? (?) | Tomar monot kisher asha re? | What do you hope for in your heart? |
-same thought on monot
+| 4:20 | বন্ধু, পথের গাছে নতুন বাসা। (?) | Bondhu, pother gachhe notun basha. | My love, there’s a new nest in a roadside tree. |
+| 4:26 | তোমার মন জুড়ে কিসের আশা রে? (?) | Tomar mon jure kisher asha re? | What hope fills your heart? |
+| 4:34 | বন্ধু, পথের গাছে নতুন বাসা। (?) | Bondhu, pother gachhe notun basha. | My love, there’s a new nest in a roadside tree. |
+পরথের porther work instead of pother? in the road theres a new house or something?
+| 4:42 | তোমার মন জুড়ে কিসের আশা রে? (?) | Tomar mon jure kisher asha re? | What hope fills your heart? |
+jure isn't right either. we should discuss this line the the chat eg offer possible words instead of just filling in this line.
+| 4:51 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 4:57 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
-| 5:01 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
+| 5:01 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
+| 5:07 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
+| 5:12 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
+
+(?) marks a tentative reading. At 1:17 and 1:32, the English covers only the clear part of the line. At 2:14 and 2:31, *thumar* records the heard pronunciation of তোমার (*tomar*).
 
 [Kalchitro’s article on Bhawaiya](https://www.kalchitro.net/literature-culture/article/1826) includes a version of the refrain and the cart-wheel verse. The wording may differ from this performance.
