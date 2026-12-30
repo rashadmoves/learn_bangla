@@ -29,7 +29,7 @@
 | 2:20 | এক! দুই! তিন! চার! পাঁচ! ছয়! সাত! | Ek! Dui! Tin! Char! Panch! Chhoy! Shat! | One! Two! Three! Four! Five! Six! Seven! |
 | 2:30 | আট এসে বললো আমার মতো, ভালো মেয়ে আর কেও নেই। | At eshe bollo amar moto, bhalo meye ar keu nei. | Eight came along and said, “No other girl is as good as me!” |
 | 2:38 | এক! দুই! তিন! চার! পাঁচ! ছয়! সাত! আট! | Ek! Dui! Tin! Char! Panch! Chhoy! Shat! At! | One! Two! Three! Four! Five! Six! Seven! Eight! |
-| 2:46 | নয় এসে বললো আমি তো নয়, সারাক্ষণ লাগে ভয়। | Noy eshe bollo ami to noy, sharakkhon lage bhoy. | Nine came along and said, “I’m Nine, and I’m scared all the time.” |
+| 2:46 | নয় এসে বললো আমি তো নয়, সারাদিন লাগে ভয়। | Noy eshe bollo ami to noy, sharaddhin lage bhoy. | Nine came along and said, “I’m Nine, and I’m scared everyday.” |
 | 2:54 | এক! দুই! তিন! চার! পাঁচ! ছয়! সাত! আট! নয়! | Ek! Dui! Tin! Char! Panch! Chhoy! Shat! At! Noy! | One! Two! Three! Four! Five! Six! Seven! Eight! Nine! |
 | 3:04 | দশ এসে বললো, কোনো ভয় নেই, আমরা করবো বিশ্ব জয়। | Dosh eshe bollo, kono bhoy nei, amra korbo bishsho joy. | Ten came along and said, “There’s nothing to fear. We’ll conquer the world!” |
 | 3:12 | এক! দুই! তিন! চার! পাঁচ! ছয়! সাত! আট! নয়! দশ! | Ek! Dui! Tin! Char! Panch! Chhoy! Shat! At! Noy! Dosh! | One! Two! Three! Four! Five! Six! Seven! Eight! Nine! Ten! |
