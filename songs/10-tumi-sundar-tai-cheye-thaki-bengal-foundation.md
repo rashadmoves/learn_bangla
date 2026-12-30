@@ -18,7 +18,7 @@ Susmita Debnath Suchi
 | 1:23 | চাঁদেরে হেরিয়া কাঁদে চকোরিনী
 | 1:29 | চাঁদেরে হেরিয়া কাঁদে চকোরিনী
 | 1:34 | বলে না তো কিছু চাঁদ
-Susmita Debnath Suchi & Mohit Khan
+Both
 | 1:39 | তুমি সুন্দর তাই চেয়ে থাকি প্রিয়
 | 1:47 | সেকি মোর অপরাধ?
 Instrumental
@@ -34,7 +34,7 @@ Mohit Khan
 Susmita Debnath Suchi 
 | 2:42 | মেঘ হেরি ঝুরে চাতকিনী মেঘ
 | 2:49 | করে না তো প্রতিবাদ
-Susmita Debnath Suchi & Mohit Khan
+Both
 | 2:53 | তুমি সুন্দর তাই চেয়ে থাকি প্রিয়
 | 3:00 | সেকি মোর অপরাধ?
 Instrumental
@@ -74,3 +74,5 @@ Both
 Mohit Khan
 | 5:26 | তুমি সুন্দর তাই চেয়ে থাকি প্রিয়
 | 5:33 | সে কি মোর অপরাধ..
+
+[Bangla Lyrics Reference on Smule](https://www.smule.com/song/nazrul-geeti-tumi-sundor-tai-cheye-thaki-priyo-karaoke-lyrics/16943298_16943298/arrangement)
