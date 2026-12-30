@@ -30,9 +30,9 @@
 | 3:51 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 3:59 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
 | 4:20 | বন্ধু, পথের গাছে নতুন বাসা। | Bondhu, pother gachhe notun basha. | My love, there’s a new nest in a roadside tree. |
-| 4:26 | তোমার মন জুড়ে কিসের আশা রে? (?) | Tomar mon jure kisher asha re? | What hope fills your heart? |
+| 4:26 | তোমার বন্ধু কিসের আশা রে | Tomar bondhu kisher asha re | My love, what are you hoping for? |
 | 4:34 | বন্ধু, পথের গাছে নতুন বাসা। | Bondhu, pother gachhe notun basha. | My love, there’s a new nest in a roadside tree. |
-| 4:42 | তোমার মন জুড়ে কিসের আশা রে? (?) | Tomar mon jure kisher asha re? | What hope fills your heart? |
+| 4:42 | তোমার বন্ধু কিসের আশা রে | Tomar bondhu kisher asha re | My love, what are you hoping for? |
 | 4:51 | ওরে প্রাণের বন্ধুরে! | Ore praner bondhure! | O love of my heart! |
 | 4:57 | বন্ধু ছাড়িয়া রইতে পারি না রে। | Bondhu chhariya roite pari na re. | My love, I can’t bear to be without you. |
 | 5:01 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |
