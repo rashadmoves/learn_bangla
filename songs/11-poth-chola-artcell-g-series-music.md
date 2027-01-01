@@ -49,6 +49,4 @@
 | 6:34 | শোনায়, তার আহ্বান। | Shonay, tar ahban. | makes me hear its call. |
 | 6:38 | Instrumental |  | |
 
-Times are approximate. The final repeat from 6:13 onward is estimated from the earlier choruses.
-
 [Lyrics Reference on Smule](https://www.smule.com/song/artcell-pothchola-artcell-karaoke-lyrics/455020407_653947/arrangement)
