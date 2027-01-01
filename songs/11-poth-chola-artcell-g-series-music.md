@@ -15,7 +15,7 @@
 | 1:41 | যেন কার মায়াতে, বাঁধা পড়েছে জীবন যে। | Jeno kar mayate, bandha porechhe jibon je. | Whose spell has bound my life? |
 | 1:47 | কত সুর কল্পনা, কত মিথ্যে প্রলোভন | Koto shur kolpona, koto mithye prolobhon | So many melodies and imaginings, so many false temptations. |
 | 1:54 | কষ্টের প্রতিটি ক্ষণ, | Koshter protiti khon, | Every moment of pain |
-| 1:58 | শোনায়, তার আহ্বান। | Shonay, tar ahban. | makes me hear its call. |
+| 1:58 | শোনায়, তার আহবান। | Shonay, tar ahoban. | makes me hear its call. |
 | 2:04 | Instrumental |  | |
 | 2:13 | আমার আলোয়, আলোকিত | Amar aloy, alokito | Longing to shine in my own light, |
 | 2:30 | হতে চেয়ে, আঁধারে মিলিয়ে। | Hote cheye, andhare miliye. | I fade into darkness. |
@@ -27,7 +27,7 @@
 | 3:06 | যেন কার মায়াতে, বাঁধা পড়েছে জীবন যে। | Jeno kar mayate, bandha porechhe jibon je. | Whose spell has bound my life? |
 | 3:12 | কত সুর কল্পনা, কত মিথ্যে প্রলোভন | Koto shur kolpona, koto mithye prolobhon | So many melodies and imaginings, so many false temptations. |
 | 3:18 | কষ্টের প্রতিটি ক্ষণ, | Koshter protiti khon, | Every moment of pain |
-| 3:22 | শোনায়, তার আহ্বান। | Shonay, tar ahban. | makes me hear its call. |
+| 3:22 | শোনায়, তার আহবান। | Shonay, tar ahoban. | makes me hear its call. |
 | 3:27 | Instrumental |  | |
 | 4:28 | আমি আজ নেই তবু, কত সুর ওঠে বেজে | Ami aj nei tobu, koto shur othe beje | Though I’m gone now, so many melodies still ring out |
 | 4:32 | তোমার ঐ গানের মাঝে। | Tomar oi ganer majhe. | in that song of yours. |
@@ -42,11 +42,11 @@
 | 6:00 | কত সুর কল্পনা, কত মিথ্যে প্রলোভন | Koto shur kolpona, koto mithye prolobhon | So many melodies and imaginings, so many false temptations. |
 | 6:06 | কষ্টের প্রতিটি ক্ষণ, | Koshter protiti khon, | Every moment of pain |
 | 6:09 | শোনায়, | Shonay, | makes me hear |
-| 6:10 | তার আহ্বান। | Tar ahban. | its call. |
+| 6:10 | তার আহবান। | Tar ahoban. | its call. |
 | 6:20 | যেন কার মায়াতে, বাঁধা পড়েছে জীবন যে। | Jeno kar mayate, bandha porechhe jibon je. | Whose spell has bound my life? |
 | 6:25 | কত সুর কল্পনা, কত মিথ্যে প্রলোভন | Koto shur kolpona, koto mithye prolobhon | So many melodies and imaginings, so many false temptations. |
 | 6:30 | কষ্টের প্রতিটি ক্ষণ, | Koshter protiti khon, | Every moment of pain |
-| 6:34 | শোনায়, তার আহ্বান। | Shonay, tar ahban. | makes me hear its call. |
+| 6:34 | শোনায়, তার আহবান। | Shonay, tar ahoban. | makes me hear its call. |
 | 6:38 | Instrumental |  | |
 
 [Lyrics Reference on Smule](https://www.smule.com/song/artcell-pothchola-artcell-karaoke-lyrics/455020407_653947/arrangement)
