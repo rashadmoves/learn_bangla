@@ -4,7 +4,7 @@
 
 ## How to practice
 
-1. **Get started.** Start with [Level 1](1-bangla-vowels-song-khelapora.md) to learn the Bangla vowels.
+1. **Get started.** Start with [Level 1](01-bangla-vowels-song-khelapora.md) to learn the Bangla vowels.
 2. **Sing along.** Play the video and sing along. If you can't read Bangla yet, follow the English transliteration.
 3. **Go solo.** Turn off the video and sing using only the lyrics.
 4. **Test your memory.** Write the lyrics from memory.
