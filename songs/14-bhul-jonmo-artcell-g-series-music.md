@@ -29,22 +29,23 @@
 | 1:53 | ভুল জন্ম, তোমাকে | Bhul jonmo tomake | O mistaken birth, I bid you |
 | 2:00 | জানাই বিদায়। | janai biday. | farewell. |
 | 2:08 | Instrumental |||
-|  | স্বপ্নমঞ্চে মেলানো | Shopnomonche melano, | On the stage of dreams, |
-|  | যায়না জীবন। | jay na jibon. | life won’t fit the script. |
-|  | অলীক স্বপ্নে | Olik shopne | Illusory dreams |
-|  | বদলায়না বাস্তবতা। | bodlay na bastobota. | can’t change reality. |
-|  | সময় বদলায়। | Shomoy bodlay. | Time changes. |
-|  | বদলায় এ জীবন। | Bodlay e jibon. | This life changes too. |
-|  | ধীরে ফিকে হয়ে যায় | Dhire fike hoye jay, | Slowly it fades away, |
-|  | আমার এ অস্তিত্ব। | amar e ostitto. | this existence of mine. |
-|  | ভুলের বেসাতি | Bhuler beshati | Let this trade in mistakes |
-|  | শেষ হয়ে যাক এবার। | shesh hoye jak ebar. | come to an end at last. |
-|  | কষ্টে ডুবে থাকা নয়, | Koshte dube thaka noy, | No more drowning in sorrow, |
-|  | নয় আর হাহাকার। | noy ar hahakar. | no more cries of despair. |
-|  | আমার দ্বৈতসত্তা করছে | Amar doitoshotta korchhe | My divided self |
-|  | আজ অস্বীকার। | aj oshikar. | says no today. |
-|  | সময়, তাকিয়ে দেখো | Shomoy takiye dekho | Time, look and see |
-|  | পরিবর্তন বাস্তবতার। | poriborton bastobotar. | how reality has changed. |
+| 3:06 | স্বপ্নমঞ্চে মেলানো | Shopnomonche melano, | On the stage of dreams, |
+| 3:10 | যায়না জীবন। | jay na jibon. | life won’t fit the script. |
+| 3:13 | অলীক স্বপ্নে | Olik shopne | Illusory dreams |
+| 3:15 | বদলায়না বাস্তবতা। | bodlay na bastobota. | can’t change reality. |
+| 3:20 | সময় বদলায়। | Shomoy bodlay. | Time changes. |
+| 3:22 | বদলায় এ জীবন। | Bodlay e jibon. | This life changes too. |
+| 3:26 | ধীরে ফিকে হয়ে যায় | Dhire fike hoye jay, | Slowly it fades away, |
+| 3:29 | আমার এ অস্তিত্ব। | amar e ostitto. | this existence of mine. |
+| 3:46 | ভুলের বেসাতি | Bhuler beshati | Let this trade in mistakes |
+| 3:49 | শেষ হয়ে যাক এবার। | shesh hoye jak ebar. | come to an end at last. |
+| 3:53 | কষ্টে ডুবে থাকা নয়, | Koshte dube thaka noy, | No more drowning in sorrow, |
+| 3:56 | নয় আর হাহাকার। | noy ar hahakar. | no more cries of despair. |
+| 3:59 | আমার দ্বৈতসত্তা করছে | Amar doitoshotta korchhe | My divided self |
+| 4:02 | আজ অস্বীকার। | aj oshikar. | says no today. |
+| 4:06 | সময়, তাকিয়ে দেখো | Shomoy takiye dekho | Time, look and see |
+| 4:09 | পরিবর্তন বাস্তবতার। | poriborton bastobotar. | how reality has changed. |
+| 4:16 | Instrumental |||
 |  | চোখের কোণে লেগে থাকা স্মৃতি, | Chokher kone lege thaka smriti, | Memories lingering in the corners of my eyes, |
 |  | ঘুমের মতো তীব্র ভালোবাসা, | ghumer moto tibro bhalobasha, | love as intense as sleep, |
 |  | আলিঙ্গনে নিমগ্ন শূন্যতা, | alingone nimogno shunnota, | emptiness immersed in an embrace, |
