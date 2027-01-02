@@ -46,13 +46,10 @@
 | 4:06 | সময়, তাকিয়ে দেখো | Shomoy takiye dekho | Time, look and see |
 | 4:09 | পরিবর্তন বাস্তবতার। | poriborton bastobotar. | how reality has changed. |
 | 4:16 | Instrumental |||
-|  | চোখের কোণে লেগে থাকা স্মৃতি, | Chokher kone lege thaka smriti, | Memories lingering in the corners of my eyes, |
-|  | ঘুমের মতো তীব্র ভালোবাসা, | ghumer moto tibro bhalobasha, | love as intense as sleep, |
-|  | আলিঙ্গনে নিমগ্ন শূন্যতা, | alingone nimogno shunnota, | emptiness immersed in an embrace, |
-|  | ভুলজন্মে আমার অসাড়তা। | bhuljonme amar osharota. | my numbness in this mistaken birth. |
-|  | তবু চিৎকার যখন | Tobu chitkar jokhon | Yet when a scream becomes |
-|  | অর্থহীন আর্তনাদ, | orthohin artonad, | a meaningless cry of anguish, |
-|  | ভুল জন্ম, তোমাকে | Bhul jonmo tomake | O mistaken birth, I bid you |
-|  | জানাই বিদায়। | janai biday. | farewell. |
+| 5:28 | চোখের কোণে লেগে থাকা স্মৃতি, | Chokher kone lege thaka smriti, | Memories lingering in the corners of my eyes, |
+| 5:32 | ঘুমের মতো তীব্র ভালোবাসা, | ghumer moto tibro bhalobasha, | love as intense as sleep, |
+| 5:37 | আলিঙ্গনে নিমগ্ন শূন্যতা, | alingone nimogno shunnota, | emptiness immersed in an embrace, |
+| 5:41 | ভুলজন্মে আমার অসাড়তা। | bhuljonme amar osharota. | my numbness in this mistaken birth. |
+| 5:56 | অসাড়তা! | Osharota! | Numbness! |
 
 [Lyrics Reference on Smule](https://www.smule.com/song/artcell-bhul-jonmo-artcell-karaoke-lyrics/3397942_3397942/arrangement)
