@@ -2,6 +2,8 @@
 
 [Bengal Foundation's YouTube Video](https://youtu.be/6IIzVssuXpE?si=oy0_KGcYQa8cVghi)
 
+FYI: I am in the process of having these lyrics vetted. They may be off on a few words.
+
 | Time | Bangla | Transliteration | English |
 | --- | --- | --- | --- |
 | 0:20 | ওরে গাড়িয়াল বন্ধুরে! | Ore gariyal bondhure! | O my love, my cart driver! |

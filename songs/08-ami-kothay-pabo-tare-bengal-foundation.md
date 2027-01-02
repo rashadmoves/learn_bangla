@@ -28,7 +28,7 @@
 | 2:48 | হেরিলে জুড়ায় আঁখি, সামান্যে কি দেখিতে পারে তারে? | Herile juray ankhi, shamannye ki dekhite pare tare? | The sight of them soothes the eyes. Can just anyone see them? |
 | 2:54 | তারে, তারে যে দেখেছে, | Tare, tare je dekhechhe, | That one, whoever has seen them |
 | 3:02 | সেই মজেছে ছাই দিয়ে সংসারে। | Shei mojechhe chhai diye shongshare. | has fallen under their spell and cast worldly life aside. |
-| 3:09 | মরি হায় রে! | Mori hay re! | Alas, I’m dying! |
+| 3:09 | মরি হায়, হায় রে! | Mori hay, hay re! | Alas, I’m dying! |
 | 3:09 (continued) | তারে যে দেখেছে সেই মজেছে, | Tare je dekhechhe shei mojechhe, | Whoever has seen them has fallen under their spell, |
 | 3:18 | ছাই দিয়ে সংসারে। | Chhai diye shongshare. | casting worldly life aside. |
 | 3:18 (continued) | ও সে না জানি কী কুহক জানে! | O she na jani ki kuhok jane! | Oh, what magic they must know! |
