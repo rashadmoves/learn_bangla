@@ -4,6 +4,52 @@
 
 | Time | Bangla | Transliteration | English |
 | --- | --- | --- | --- |
-
+|  | আমি জন্মাতে দেখেছি | Ami jonmate dekhechhi | I’ve seen the birth of |
+|  | জীবনের সব ভুলগুলো | Jiboner shob bhulgulo | all the mistakes in my life. |
+|  | জীবন ভুল না হতে পারে | Jibon bhul na hote pare | Life itself may be no mistake. |
+|  | হয়তো সময় ভুল ছিলো | Hoyto shomoy bhul chhilo | Maybe the timing was wrong. |
+|  | সময়ের ভুলে জীবনমঞ্চে | Shomoyer bhule jibonmonche | By a quirk of time, on life’s stage |
+|  | অভিনয় করছি আমি | Obhinoy korchhi ami | I’m playing a part. |
+|  | নষ্ট হচ্ছে স্বকীয়তা | Noshto hochchhe shokiyota | I’m losing my individuality. |
+|  | ক্রমশ নষ্ট হচ্ছি আমি | Kromosho noshto hochchhi ami | Little by little, I’m falling apart. |
+|  | আমি জন্মাতে দেখেছি | Ami jonmate dekhechhi | I’ve seen the birth of |
+|  | জীবনের সব ভুলগুলো | Jiboner shob bhulgulo | all the mistakes in my life. |
+|  | জীবন ভুল না হতে পারে | Jibon bhul na hote pare | Life itself may be no mistake. |
+|  | হয়তো সময় ভুল ছিলো | Hoyto shomoy bhul chhilo | Maybe the timing was wrong. |
+|  | সময়ের ভুলে জীবনমঞ্চে | Shomoyer bhule jibonmonche | By a quirk of time, on life’s stage |
+|  | অভিনয় করছি আমি | Obhinoy korchhi ami | I’m playing a part. |
+|  | নষ্ট হচ্ছে স্বকীয়তা | Noshto hochchhe shokiyota | I’m losing my individuality. |
+|  | ক্রমশ নষ্ট হচ্ছি আমি | Kromosho noshto hochchhi ami | Little by little, I’m falling apart. |
+|  | তবু চিৎকার যখন | Tobu chitkar jokhon | Yet when a shout becomes |
+|  | অর্থহীন আর্তনাদ | Orthohin artonad | a meaningless cry of pain, |
+|  | প্রতিবাদ কোনো | Protibad kono | when protest is some |
+|  | দুর্বোধ্য ভাষা | Durboddho bhasha | incomprehensible language, |
+|  | সবাই যখন আদিম উল্লাসে মত্ত | Shobai jokhon adim ullashe motto | when everyone is drunk on primal joy, |
+|  | ভুল জন্ম তোমাকে | Bhul jonmo tomake | O mistaken birth, I bid you |
+|  | জানাই বিদায় | Janai biday | farewell. |
+|  | স্বপ্নমঞ্চে মেলানো | Shopnomonche melano | On the stage of dreams, |
+|  | যায়না জীবন | Jay na jibon | life won’t fit the script. |
+|  | অলীক স্বপ্নে | Olik shopne | Illusory dreams |
+|  | বদলায়না বাস্তবতা | Bodlay na bastobota | can’t change reality. |
+|  | সময় বদলায় | Shomoy bodlay | Time changes, |
+|  | বদলায় এ জীবন | Bodlay e jibon | and so does this life. |
+|  | ধীরে ফিকে হয়ে যায় | Dhire fike hoye jay | Slowly it fades away, |
+|  | আমার এ অস্তিত্ব | Amar e ostitto | this existence of mine. |
+|  | ভুলের বেসাতি | Bhuler beshati | Let this trade in mistakes |
+|  | শেষ হয়ে যাক এবার | Shesh hoye jak ebar | come to an end at last. |
+|  | কষ্টে ডুবে থাকা নয় | Koshte dube thaka noy | No more drowning in sorrow, |
+|  | নয় আর হাহাকার | Noy ar hahakar | no more cries of despair. |
+|  | আমার দ্বৈতসত্তা করছে | Amar doitoshotta korchhe | My divided self |
+|  | আজ অস্বীকার | Aj oshikar | says no today. |
+|  | সময় তাকিয়ে দেখো | Shomoy takiye dekho | Time, look and see |
+|  | পরিবর্তন বাস্তবতার | Poriborton bastobotar | how reality has changed. |
+|  | চোখের কোণে লেগে থাকা স্মৃতি | Chokher kone lege thaka smriti | Memories lingering in the corners of my eyes, |
+|  | ঘুমের মতো তীব্র ভালোবাসা | Ghumer moto tibro bhalobasha | love as intense as sleep, |
+|  | আলিঙ্গনে নিমগ্ন শূন্যতা | Alingone nimogno shunnota | emptiness lost in an embrace, |
+|  | ভুলজন্মে আমার অসাড়তা | Bhuljonme amar osharota | my numbness in this mistaken birth. |
+|  | তবু চিৎকার যখন | Tobu chitkar jokhon | Yet when a shout becomes |
+|  | অর্থহীন আর্তনাদ | Orthohin artonad | a meaningless cry of pain, |
+|  | ভুল জন্ম তোমাকে | Bhul jonmo tomake | O mistaken birth, I bid you |
+|  | জানাই বিদায় | Janai biday | farewell. |
 
 [Lyrics Reference on Smule](https://www.smule.com/song/artcell-bhul-jonmo-artcell-karaoke-lyrics/3397942_3397942/arrangement)
