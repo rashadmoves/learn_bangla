@@ -4,29 +4,31 @@
 
 | Time | Bangla | Transliteration | English |
 | --- | --- | --- | --- |
-|  | আমি জন্মাতে দেখেছি | Ami jonmate dekhechhi | I’ve seen the birth of |
-|  | জীবনের সব ভুলগুলো। | jiboner shob bhulgulo. | all my life's mistakes. |
-|  | জীবন ভুল না হতে পারে— | Jibon bhul na hote pare— | Life itself may not be wrong— |
-|  | হয়তো সময় ভুল ছিলো। | hoyto shomoy bhul chhilo. | perhaps the timing was wrong. |
-|  | সময়ের ভুলে, জীবনমঞ্চে | Shomoyer bhule jibonmonche | By time's mistake, on the stage of life |
-|  | অভিনয় করছি আমি। | Obhinoy korchhi ami. | I’m playing a part. |
-|  | নষ্ট হচ্ছে স্বকীয়তা। | Noshto hochchhe shokiyota. | My individuality is being ruined. |
-|  | ক্রমশ নষ্ট হচ্ছি আমি। | Kromosho noshto hochchhi ami. | Gradually, I am being ruined. |
-|  | আমি জন্মাতে দেখেছি | Ami jonmate dekhechhi | I’ve seen the birth of |
-|  | জীবনের সব ভুলগুলো। | jiboner shob bhulgulo. | all my life's mistakes. |
-|  | জীবন ভুল না হতে পারে— | Jibon bhul na hote pare— | Life itself may not be wrong— |
-|  | হয়তো সময় ভুল ছিলো। | hoyto shomoy bhul chhilo. | perhaps the timing was wrong. |
-|  | সময়ের ভুলে, জীবনমঞ্চে | Shomoyer bhule jibonmonche | By time's mistake, on the stage of life |
-|  | অভিনয় করছি আমি। | Obhinoy korchhi ami. | I’m playing a part. |
-|  | নষ্ট হচ্ছে স্বকীয়তা। | Noshto hochchhe shokiyota. | My individuality is being ruined. |
-|  | ক্রমশ নষ্ট হচ্ছি আমি। | Kromosho noshto hochchhi ami. | Gradually, I am being ruined. |
-|  | তবু চিৎকার যখন | Tobu chitkar jokhon | Yet when a scream becomes |
-|  | অর্থহীন আর্তনাদ, | orthohin artonad, | a meaningless cry of anguish, |
-|  | প্রতিবাদ কোনো | protibad kono | when protest is some |
-|  | দুর্বোধ্য ভাষা, | durboddho bhasha, | incomprehensible language, |
-|  | সবাই যখন আদিম উল্লাসে মত্ত, | shobai jokhon adim ullashe motto, | when everyone is drunk on primal joy, |
-|  | ভুল জন্ম, তোমাকে | Bhul jonmo tomake | O mistaken birth, I bid you |
-|  | জানাই বিদায়। | janai biday. | farewell. |
+| 0:00 | Instrumental |||
+| 0:28 | আমি জন্মাতে দেখেছি | Ami jonmate dekhechhi | I’ve seen the birth of |
+| 0:32 | জীবনের সব ভুলগুলো। | jiboner shob bhulgulo. | all my life's mistakes. |
+| 0:37 | জীবন ভুল না হতে পারে— | Jibon bhul na hote pare— | Life itself may not be wrong— |
+| 0:41 | হয়তো সময় ভুল ছিলো। | hoyto shomoy bhul chhilo. | perhaps the timing was wrong. |
+| 0:44 | সময়ের ভুলে, জীবনমঞ্চে | Shomoyer bhule jibonmonche | By time's mistake, on the stage of life |
+| 0:50 | অভিনয় করছি আমি। | Obhinoy korchhi ami. | I’m playing a part. |
+| 0:53 | নষ্ট হচ্ছে স্বকীয়তা। | Noshto hochchhe shokiyota. | My individuality is being ruined. |
+| 0:59 | ক্রমশ নষ্ট হচ্ছি আমি। | Kromosho noshto hochchhi ami. | Gradually, I am being ruined. |
+| 1:04 | আমি জন্মাতে দেখেছি | Ami jonmate dekhechhi | I’ve seen the birth of |
+| 1:08 | জীবনের সব ভুলগুলো। | jiboner shob bhulgulo. | all my life's mistakes. |
+| 1:12 | জীবন ভুল না হতে পারে— | Jibon bhul na hote pare— | Life itself may not be wrong— |
+| 1:17 | হয়তো সময় ভুল ছিলো। | hoyto shomoy bhul chhilo. | perhaps the timing was wrong. |
+| 1:20 | সময়ের ভুলে, জীবনমঞ্চে | Shomoyer bhule jibonmonche | By time's mistake, on the stage of life |
+| 1:26 | অভিনয় করছি আমি। | Obhinoy korchhi ami. | I’m playing a part. |
+| 1:29 | নষ্ট হচ্ছে স্বকীয়তা। | Noshto hochchhe shokiyota. | My individuality is being ruined. |
+| 1:35 | ক্রমশ নষ্ট হচ্ছি আমি। | Kromosho noshto hochchhi ami. | Gradually, I am being ruined. |
+| 1:39 | তবু চিৎকার যখন | Tobu chitkar jokhon | Yet when a scream becomes |
+| 1:41 | অর্থহীন আর্তনাদ, | orthohin artonad, | a meaningless cry of anguish, |
+| 1:43 | প্রতিবাদ কোনো | protibad kono | when protest is some |
+| 1:45 | দুর্বোধ্য ভাষা, | durboddho bhasha, | incomprehensible language, |
+| 1:48 | সবাই যখন আদিম উল্লাসে মত্ত, | shobai jokhon adim ullashe motto, | when everyone is drunk on primal joy, |
+| 1:53 | ভুল জন্ম, তোমাকে | Bhul jonmo tomake | O mistaken birth, I bid you |
+| 2:00 | জানাই বিদায়। | janai biday. | farewell. |
+| 2:08 | Instrumental |||
 |  | স্বপ্নমঞ্চে মেলানো | Shopnomonche melano, | On the stage of dreams, |
 |  | যায়না জীবন। | jay na jibon. | life won’t fit the script. |
 |  | অলীক স্বপ্নে | Olik shopne | Illusory dreams |
